@@ -17,7 +17,7 @@
 - Total scenarios recorded: **25**
 - Scenarios recorded as passed for the exploratory scope: **25**
 - Confirmed product bugs: **0**
-- Evidence screenshots: **Not included yet**. Add the original screenshots before final submission if evidence is required.
+- Evidence screenshots: Included in the ""Evidence_Screenshots"" (Evidence_Screenshots/) folder. The folder contains selected screenshots documenting the CodeZero AI product exploration and repository analysis.
 
 ## Important scope note
 
