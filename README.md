@@ -17,8 +17,7 @@
 - Total scenarios recorded: **25**
 - Scenarios recorded as passed for the exploratory scope: **25**
 - Confirmed product bugs: **0**
-- Evidence screenshots: Included in the ""Evidence_Screenshots"" (Evidence_Screenshots/) folder. The folder contains selected screenshots documenting the CodeZero AI product exploration and repository analysis.
-
+- Evidence screenshots: Selected screenshots from the CodeZero AI product exploration are available in the "Evidence_Screenshots" (Evidence_Screenshots/) folder.
 ## Important scope note
 
 These were repository-exploration and explanation-quality scenarios. They were not a full functional regression suite for Flask or a comprehensive UI test of CodeZero. A PASS indicates that CodeZero returned a relevant explanation for the requested scenario and no file modification was reported. It does not mean every underlying Flask behavior was independently executed and validated.
