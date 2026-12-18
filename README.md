@@ -10,7 +10,7 @@
 - `Findings_and_Bug_Reports.docx` — findings register and bug-report disposition. No confirmed product bug was established; response-quality observations are separated from product defects.
 - `Environment_Setup.docx` — environment and setup record.
 - `Final_Reflections.docx` — five learning reflections.
-- `Evidence_Screenshots/` — add the screenshots captured during the test sessions here.
+- 'Evidence_Screenshots/' — selected screenshots documenting repository exploration and assessment evidence.
 
 ## Test summary
 
